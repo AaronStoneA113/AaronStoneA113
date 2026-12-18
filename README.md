@@ -15,7 +15,9 @@
   <a href="https://toolchest.pages.dev/"><img src="https://img.shields.io/badge/ToolChest-Offline_Hub-2563eb?style=for-the-badge&logo=googlechrome&logoColor=60a5fa&labelColor=0f172a" alt="ToolChest" /></a>
   <a href="https://aaronstonea13.github.io/Resume/"><img src="https://img.shields.io/badge/Resume-Live_CV-1e40af?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0f172a" alt="Resume" /></a>
   <a href="https://x.com/ARoy_A13"><img src="https://img.shields.io/badge/X-@ARoy__A13-1d4ed8?style=for-the-badge&logo=x&logoColor=white&labelColor=0f172a" alt="X" /></a>
+  <a href="https://instagram.com/roy_a13"><img src="https://img.shields.io/badge/Instagram-@roy__a13-2563eb?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f172a" alt="Instagram" /></a>
   <a href="mailto:abhishekroy.1599@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0284c7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" alt="Email" /></a>
+  <a href="https://buymeachai.in/roy_a13"><img src="https://img.shields.io/badge/Buy_Me_a_Smoke-Support-1e40af?style=for-the-badge&logo=buymeacoffee&logoColor=60a5fa&labelColor=0f172a" alt="Buy Me a Smoke" /></a>
 </p>
 
 </div>
