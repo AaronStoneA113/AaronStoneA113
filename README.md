@@ -11,14 +11,14 @@
 <br />
 
 <p>
-  <a href="https://roy-a13.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-roy--a13.pages.dev-1d4ed8?style=for-the-badge&logo=cloudflarepages&logoColor=white&labelColor=0f172a" alt="Portfolio" /></a>
-  <a href="https://toolchest.pages.dev/"><img src="https://img.shields.io/badge/ToolChest-Offline_Hub-2563eb?style=for-the-badge&logo=googlechrome&logoColor=60a5fa&labelColor=0f172a" alt="ToolChest" /></a>
-  <a href="https://aaronstonea13.github.io/Resume/"><img src="https://img.shields.io/badge/Resume-Live_CV-1e40af?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0f172a" alt="Resume" /></a>
-  <a href="https://x.com/ARoy_A13"><img src="https://img.shields.io/badge/X-@ARoy__A13-1d4ed8?style=for-the-badge&logo=x&logoColor=white&labelColor=0f172a" alt="X" /></a>
-  <a href="https://instagram.com/roy_a13"><img src="https://img.shields.io/badge/Instagram-@roy__a13-2563eb?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f172a" alt="Instagram" /></a>
-  <a href="mailto:abhishekroy.1599@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0284c7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" alt="Email" /></a>
-  <a href="https://buymeachai.in/roy_a13"><img src="https://img.shields.io/badge/Buy_Me_a_Chai-Support-1e40af?style=for-the-badge&logo=buymeacoffee&logoColor=60a5fa&labelColor=0f172a" alt="Buy Me a Chai" /></a>
-  <a href="https://www.buymeacoffee.com/roy_a13"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-1d4ed8?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=0f172a" alt="Buy Me a Coffee" /></a>
+  <a href="https://roy-a13.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-1d4ed8?style=flat&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://toolchest.pages.dev/"><img src="https://img.shields.io/badge/ToolChest-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="ToolChest" /></a>&nbsp;
+  <a href="https://aaronstonea13.github.io/Resume/"><img src="https://img.shields.io/badge/Resume-1e40af?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>&nbsp;
+  <a href="https://x.com/ARoy_A13"><img src="https://img.shields.io/badge/X-0f172a?style=flat&logo=x&logoColor=60a5fa" alt="X" /></a>&nbsp;
+  <a href="https://instagram.com/roy_a13"><img src="https://img.shields.io/badge/Instagram-0f172a?style=flat&logo=instagram&logoColor=60a5fa" alt="Instagram" /></a>&nbsp;
+  <a href="mailto:abhishekroy.1599@gmail.com"><img src="https://img.shields.io/badge/Email-0284c7?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://buymeachai.in/roy_a13"><img src="https://img.shields.io/badge/Chai-1e3a8a?style=flat&logo=buymeacoffee&logoColor=60a5fa" alt="Buy Me a Chai" /></a>&nbsp;
+  <a href="https://www.buymeacoffee.com/roy_a13"><img src="https://img.shields.io/badge/Coffee-1d4ed8?style=flat&logo=buymeacoffee&logoColor=white" alt="Buy Me a Coffee" /></a>
 </p>
 
 </div>
@@ -57,8 +57,8 @@
 ### `04 //` GitHub Telemetry
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=AaronStoneA113&show_icons=true&bg_color=0d1117&border_color=1e3a5f&title_color=60a5fa&icon_color=3b82f6&text_color=cbd5e1&ring_color=3b82f6&hide_border=false" alt="Abhishek Roy's GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com/?user=AaronStoneA113&background=0d1117&border=1e3a5f&ring=3b82f6&fire=38bdf8&currStreakLabel=60a5fa&sideLabels=94a3b8&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=64748b" alt="Abhishek Roy's GitHub Streak" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AaronStoneA113&show_icons=true&bg_color=0d1117&border_color=1e3a5f&title_color=60a5fa&icon_color=3b82f6&text_color=cbd5e1&ring_color=3b82f6&hide_border=false" alt="Abhishek Roy's GitHub Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=AaronStoneA113&background=0d1117&border=1e3a5f&ring=3b82f6&fire=38bdf8&currStreakLabel=60a5fa&sideLabels=94a3b8&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=64748b" alt="Abhishek Roy's GitHub Streak" />
 </div>
 
 <br />
