@@ -17,7 +17,8 @@
   <a href="https://x.com/ARoy_A13"><img src="https://img.shields.io/badge/X-@ARoy__A13-1d4ed8?style=for-the-badge&logo=x&logoColor=white&labelColor=0f172a" alt="X" /></a>
   <a href="https://instagram.com/roy_a13"><img src="https://img.shields.io/badge/Instagram-@roy__a13-2563eb?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f172a" alt="Instagram" /></a>
   <a href="mailto:abhishekroy.1599@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0284c7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" alt="Email" /></a>
-  <a href="https://buymeachai.in/roy_a13"><img src="https://img.shields.io/badge/Buy_Me_a_Smoke-Support-1e40af?style=for-the-badge&logo=buymeacoffee&logoColor=60a5fa&labelColor=0f172a" alt="Buy Me a Smoke" /></a>
+  <a href="https://buymeachai.in/roy_a13"><img src="https://img.shields.io/badge/Buy_Me_a_Chai-Support-1e40af?style=for-the-badge&logo=buymeacoffee&logoColor=60a5fa&labelColor=0f172a" alt="Buy Me a Chai" /></a>
+  <a href="https://www.buymeacoffee.com/roy_a13"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-1d4ed8?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=0f172a" alt="Buy Me a Coffee" /></a>
 </p>
 
 </div>
