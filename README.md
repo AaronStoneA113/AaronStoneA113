@@ -37,6 +37,7 @@
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Précis** | Local-first editorial resume builder with ATS matching & BYOK AI tailoring | `React` `TS` `IndexedDB` | [Live](https://precis.pages.dev/) |
 | **OnlyPassport** | Offline 300 DPI passport & visa photo studio with A4/4x6 print sheets | `HTML` `Canvas` `JS` | [Live](https://onlypassport.pages.dev/) · [Source](https://github.com/AaronStoneA113/passport-photo-studio) |
 | **OnlyFormPrep** | Client-side PDF merger & strict-KB image prepper for application portals | `JS` `PDF-Lib` `PDF.js` | [Live](https://onlyformprep.pages.dev/) · [Source](https://github.com/AaronStoneA113/form-prep-studio) |
 | **OnlyExif** | Lossless binary EXIF, GPS, XMP & IPTC metadata inspector and stripper | `JavaScript` `Binary` | [Live](https://onlyexif.pages.dev/) · [Source](https://github.com/AaronStoneA113/onlyexif) |
