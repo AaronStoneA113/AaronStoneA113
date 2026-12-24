@@ -41,6 +41,7 @@
 | **OnlyPassport** | Offline 300 DPI passport & visa photo studio with A4/4x6 print sheets | `HTML` `Canvas` `JS` | [Live](https://onlypassport.pages.dev/) · [Source](https://github.com/AaronStoneA113/passport-photo-studio) |
 | **OnlyFormPrep** | Client-side PDF merger & strict-KB image prepper for application portals | `JS` `PDF-Lib` `PDF.js` | [Live](https://onlyformprep.pages.dev/) · [Source](https://github.com/AaronStoneA113/form-prep-studio) |
 | **OnlyExif** | Lossless binary EXIF, GPS, XMP & IPTC metadata inspector and stripper | `JavaScript` `Binary` | [Live](https://onlyexif.pages.dev/) · [Source](https://github.com/AaronStoneA113/onlyexif) |
+| **OnlyFrame** | Offline photo framing, custom backgrounds, and screenshot redaction studio | `JS` `Canvas` | [Live](https://onlyframe.pages.dev/) · [Source](https://github.com/AaronStoneA113/onlyframe) |
 | **OnlyUPI** | Offline NPCI UPI QR, counter standees & print PDF generator | `JS` `SVG` `PDF` | [Live](https://onlyupi.pages.dev/) · [Source](https://github.com/AaronStoneA113/onlyupi) |
 | **Andy Desktop** | Linux desktop client for Antigravity ACP, FreeLLMAPI, Ollama & Tailscale remote | `Flutter` `Dart` `Linux` | [Source](https://github.com/AaronStoneA113/andy-desktop) |
 | **Gurukul Group** | Full-stack institutional website built and deployed end-to-end | `HTML` `CSS` `JS` | [Live](https://www.gurukulgroup.in/) · [Source](https://github.com/AaronStoneA113/gurukul-website) |
