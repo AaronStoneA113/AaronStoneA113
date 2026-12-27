@@ -59,7 +59,8 @@
 ### `04 //` GitHub Telemetry
 
 <div align="center">
-  <img width="62%" src="https://streak-stats.demolab.com/?user=AaronStoneA113&background=0d1117&border=1e3a5f&ring=3b82f6&fire=38bdf8&currStreakLabel=60a5fa&sideLabels=94a3b8&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=64748b" alt="Abhishek Roy's GitHub Streak" />
+  <img width="49%" src="https://raw.githubusercontent.com/AaronStoneA113/AaronStoneA113/output/github-stats.svg" alt="Abhishek Roy's GitHub Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=AaronStoneA113&background=0d1117&border=1e3a5f&ring=3b82f6&fire=38bdf8&currStreakLabel=60a5fa&sideLabels=94a3b8&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=64748b" alt="Abhishek Roy's GitHub Streak" />
 </div>
 
 <br />
