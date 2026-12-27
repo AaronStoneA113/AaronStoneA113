@@ -13,7 +13,7 @@
 <p>
   <a href="https://roy-a13.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-1d4ed8?style=flat&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>&nbsp;
   <a href="https://toolchest.pages.dev/"><img src="https://img.shields.io/badge/ToolChest-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="ToolChest" /></a>&nbsp;
-  <a href="https://aaronstonea13.github.io/Resume/"><img src="https://img.shields.io/badge/Resume-1e40af?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>&nbsp;
+  <a href="https://aaronstonea113.github.io/Resume/"><img src="https://img.shields.io/badge/Resume-1e40af?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>&nbsp;
   <a href="https://x.com/ARoy_A13"><img src="https://img.shields.io/badge/X-0f172a?style=flat&logo=x&logoColor=60a5fa" alt="X" /></a>&nbsp;
   <a href="https://instagram.com/roy_a13"><img src="https://img.shields.io/badge/Instagram-0f172a?style=flat&logo=instagram&logoColor=60a5fa" alt="Instagram" /></a>&nbsp;
   <a href="mailto:abhishekroy.1599@gmail.com"><img src="https://img.shields.io/badge/Email-0284c7?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
@@ -43,7 +43,7 @@
 | **OnlyExif** | Lossless binary EXIF, GPS, XMP & IPTC metadata inspector and stripper | `JavaScript` `Binary` | [Live](https://onlyexif.pages.dev/) · [Source](https://github.com/AaronStoneA113/onlyexif) |
 | **OnlyFrame** | Offline photo framing, custom backgrounds, and screenshot redaction studio | `JS` `Canvas` | [Live](https://onlyframe.pages.dev/) · [Source](https://github.com/AaronStoneA113/onlyframe) |
 | **OnlyUPI** | Offline NPCI UPI QR, counter standees & print PDF generator | `JS` `SVG` `PDF` | [Live](https://onlyupi.pages.dev/) · [Source](https://github.com/AaronStoneA113/onlyupi) |
-| **Andy Desktop** | Linux desktop client for Antigravity ACP, FreeLLMAPI, Ollama & Tailscale remote | `Flutter` `Dart` `Linux` | [Source](https://github.com/AaronStoneA113/andy-desktop) |
+| **Andy Desktop** | Linux desktop client for Antigravity ACP, FreeLLMAPI, Ollama & Tailscale remote | `Flutter` `Dart` `Linux` | [Releases](https://github.com/AaronStoneA113/andy-desktop/releases/latest) · [Source](https://github.com/AaronStoneA113/andy-desktop) |
 | **Gurukul Group** | Full-stack institutional website built and deployed end-to-end | `HTML` `CSS` `JS` | [Live](https://www.gurukulgroup.in/) · [Source](https://github.com/AaronStoneA113/gurukul-website) |
 
 <img src="./assets/divider.svg" alt="" width="100%" />
@@ -51,7 +51,7 @@
 ### `03 //` Core Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css,dart,flutter,py,mysql,cloudflare,linux,git&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,js,ts,react,html,css,dart,flutter,py,mysql,cloudflare,linux,git&theme=dark" alt="Tech Stack" />
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
@@ -59,8 +59,7 @@
 ### `04 //` GitHub Telemetry
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AaronStoneA113&show_icons=true&bg_color=0d1117&border_color=1e3a5f&title_color=60a5fa&icon_color=3b82f6&text_color=cbd5e1&ring_color=3b82f6&hide_border=false" alt="Abhishek Roy's GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=AaronStoneA113&background=0d1117&border=1e3a5f&ring=3b82f6&fire=38bdf8&currStreakLabel=60a5fa&sideLabels=94a3b8&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=64748b" alt="Abhishek Roy's GitHub Streak" />
+  <img width="62%" src="https://streak-stats.demolab.com/?user=AaronStoneA113&background=0d1117&border=1e3a5f&ring=3b82f6&fire=38bdf8&currStreakLabel=60a5fa&sideLabels=94a3b8&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=64748b" alt="Abhishek Roy's GitHub Streak" />
 </div>
 
 <br />
