@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Abhishek Roy — Full-Stack Engineer & Offline-First Toolmaker" width="100%" />
+<img src="./assets/hero.svg" alt="Abhishek Roy - Full-Stack Engineer and Offline-First Toolmaker" width="100%" />
 
 <br />
 
@@ -13,7 +13,7 @@
 <p>
   <a href="https://roy-a13.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-1d4ed8?style=flat&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>&nbsp;
   <a href="https://toolchest.pages.dev/"><img src="https://img.shields.io/badge/ToolChest-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="ToolChest" /></a>&nbsp;
-  <a href="https://aaronstonea113.github.io/Resume/"><img src="https://img.shields.io/badge/Resume-1e40af?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>&nbsp;
+  <a href="https://roy-a13.pages.dev/resume"><img src="https://img.shields.io/badge/Resume-1e40af?style=flat&logo=readthedocs&logoColor=white" alt="Resume" /></a>&nbsp;
   <a href="https://x.com/ARoy_A13"><img src="https://img.shields.io/badge/X-0f172a?style=flat&logo=x&logoColor=60a5fa" alt="X" /></a>&nbsp;
   <a href="https://instagram.com/roy_a13"><img src="https://img.shields.io/badge/Instagram-0f172a?style=flat&logo=instagram&logoColor=60a5fa" alt="Instagram" /></a>&nbsp;
   <a href="mailto:abhishekroy.1599@gmail.com"><img src="https://img.shields.io/badge/Email-0284c7?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
@@ -27,7 +27,7 @@
 
 ### `01 //` Profile Matrix
 
-- **Philosophy:** Privacy-first software — fast, zero-upload utilities that process everything locally on your device.
+- **Philosophy:** Privacy-first software: fast, zero-upload utilities that process everything locally on your device.
 - **Currently:** Building cross-platform Linux AI tools, client-side web studios, and full-stack web experiences.
 - **Research & Engineering:** Chaotic map image encryption (Arnold Cat & Henon Maps), Flutter desktop architecture, and full-stack deployments.
 
@@ -37,6 +37,8 @@
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Portfolio** | Dark editorial showcase, terminal (`>_`), and command palette (`⌘K`) | `HTML` `GSAP` `WebGL` | [Live](https://roy-a13.pages.dev/) · [Source](https://github.com/AaronStoneA113/roy-a13) |
+| **ToolChest** | Central directory for 6 zero-upload, offline browser utilities | `HTML` `CSS` `JS` | [Live](https://toolchest.pages.dev/) · [Source](https://github.com/AaronStoneA113/toolchest) |
 | **Précis** | Local-first editorial resume builder with ATS matching & BYOK AI tailoring | `React` `TS` `IndexedDB` | [Live](https://precis.pages.dev/) · [Source](https://github.com/AaronStoneA113/precis) |
 | **OnlyPassport** | Offline 300 DPI passport & visa photo studio with A4/4x6 print sheets | `HTML` `Canvas` `JS` | [Live](https://onlypassport.pages.dev/) · [Source](https://github.com/AaronStoneA113/passport-photo-studio) |
 | **OnlyFormPrep** | Client-side PDF merger & strict-KB image prepper for application portals | `JS` `PDF-Lib` `PDF.js` | [Live](https://onlyformprep.pages.dev/) · [Source](https://github.com/AaronStoneA113/form-prep-studio) |
@@ -51,7 +53,7 @@
 ### `03 //` Core Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,js,ts,react,html,css,dart,flutter,py,mysql,cloudflare,linux,git&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,js,ts,react,nodejs,html,css,dart,flutter,py,flask,postgres,mongodb,mysql,docker,kubernetes,cloudflare,linux,git&theme=dark" alt="Tech Stack" />
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />

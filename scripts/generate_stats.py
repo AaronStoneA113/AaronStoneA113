@@ -28,7 +28,6 @@ query($login: String!) {
             size
             node {
               name
-              color
             }
           }
         }
@@ -72,7 +71,10 @@ def fetch_stats(login: str, token: str) -> dict:
         body = json.loads(resp.read().decode("utf-8"))
     if "errors" in body:
         raise RuntimeError(f"GraphQL errors: {body['errors']}")
-    return body["data"]["user"]
+    user = body.get("data", {}).get("user")
+    if not user:
+        raise RuntimeError(f"GitHub user not found: {login}")
+    return user
 
 
 def render_svg(user: dict) -> str:
@@ -99,7 +101,7 @@ def render_svg(user: dict) -> str:
 
     rows = [
         ("Public Repos", str(public_repos), "Total Stars", str(stars)),
-        ("Commits (1y)", str(commits_year), "Contributed To", str(contributed)),
+        ("Commits (1y)", str(commits_year), "External Repos", str(contributed)),
         ("Pull Requests", str(prs), "Issues Opened", str(issues)),
     ]
 
@@ -131,7 +133,8 @@ def render_svg(user: dict) -> str:
             bar_x += seg_w
 
             col_x = 24 + i * 91
-            short_lang = html.escape(lang)
+            display_lang = lang if len(lang) <= 10 else f"{lang[:9]}."
+            short_lang = html.escape(display_lang)
             pct_label = f"{pct * 100:.0f}%"
             legend_parts.append(
                 f'<circle cx="{col_x + 4}" cy="171" r="3.2" fill="{color}" />'
