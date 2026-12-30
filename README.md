@@ -38,7 +38,10 @@
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Portfolio** | Dark editorial showcase, terminal (`>_`), and command palette (`⌘K`) | `HTML` `GSAP` `WebGL` | [Live](https://roy-a13.pages.dev/) · [Source](https://github.com/AaronStoneA113/roy-a13) |
-| **ToolChest** | Central directory for 6 zero-upload, offline browser utilities | `HTML` `CSS` `JS` | [Live](https://toolchest.pages.dev/) · [Source](https://github.com/AaronStoneA113/toolchest) |
+| **ToolChest** | Central directory for 7 zero-upload, offline browser utilities | `HTML` `CSS` `JS` | [Live](https://toolchest.pages.dev/) · [Source](https://github.com/AaronStoneA113/toolchest) |
+| **ChartDeck** | Turn CSVs & editable tables into ECharts visualizations & KPI cards (`PNG`/`SVG`) | `React` `TS` `ECharts` | [Live](https://chartdeck.pages.dev/) · [Source](https://github.com/AaronStoneA113/chartdeck) |
+| **TokenBook** | Offline `DESIGN.md` & `:root` token studio with ColorHunt presets & WCAG checks | `React` `TS` `Tailwind` | [Live](https://tokenbook.pages.dev/) · [Source](https://github.com/AaronStoneA113/tokenbook) |
+| **KinetikLab** | Interactive playground for Motion springs, Liquid Glass & layout shuffles | `React` `TS` `Motion` | [Live](https://kinetiklab.pages.dev/) · [Source](https://github.com/AaronStoneA113/kinetiklab) |
 | **Précis** | Local-first editorial resume builder with ATS matching & BYOK AI tailoring | `React` `TS` `IndexedDB` | [Live](https://precis.pages.dev/) · [Source](https://github.com/AaronStoneA113/precis) |
 | **OnlyPassport** | Offline 300 DPI passport & visa photo studio with A4/4x6 print sheets | `HTML` `Canvas` `JS` | [Live](https://onlypassport.pages.dev/) · [Source](https://github.com/AaronStoneA113/passport-photo-studio) |
 | **OnlyFormPrep** | Client-side PDF merger & strict-KB image prepper for application portals | `JS` `PDF-Lib` `PDF.js` | [Live](https://onlyformprep.pages.dev/) · [Source](https://github.com/AaronStoneA113/form-prep-studio) |
